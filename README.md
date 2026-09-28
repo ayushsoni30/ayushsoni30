@@ -22,7 +22,7 @@ Mission   : Build Useful Products
 
 ---
 
-### 🧠 About Me
+### 🧠 About Meee
 
 ```javascript
 const ayush = {
