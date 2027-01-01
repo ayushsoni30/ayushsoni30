@@ -1,111 +1,191 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=AYUSH%20SONI&fontSize=70&fontAlignY=40&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20GenAI%20Explorer&descAlignY=60" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:141E30,100:243B55&text=AYUSH%20SONI&fontSize=65&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=AI%20Software%20Engineer%20%7C%20Full%20Stack%20%26%20GenAI%20Developer&descAlignY=62&descSize=17" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;MERN+Stack+Developer;GenAI+Explorer;Python+Programmer;Building+AI+Powered+Applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&pause=1500&color=58A6FF&center=true&vCenter=true&width=850&lines=AI+Software+Engineer;Full+Stack+Developer;GenAI+%26+Agentic+AI+Developer;Building+Intelligent+Applications;Turning+Ideas+Into+Software" />
 </p>
 
-
+---
 
 <div align="center">
 
+### About Me
+
+AI Software Engineer passionate about building intelligent applications by combining Full Stack Development with Generative AI.
+
 ```yaml
-Status    : Online
-Role      : Full Stack Developer
-Learning  : GenAI • RAG • AI Agents
-Stack     : MERN + Python
-Mission   : Build Useful Products
+Name       : Ayush Soni
+Role       : AI Software Engineer
+Focus      : Full Stack Development & GenAI
+Stack      : MERN + Python
+AI         : LangChain, LLMs, AI Agents
+Currently  : Exploring Agentic AI & RAG
+Goal       : Build Scalable, Intelligent Products
 ```
 
 </div>
 
 ---
 
-### 🧠 About Meee
+### About Me
 
 ```javascript
 const ayush = {
-  code: ["JavaScript", "Python"],
-  frontend: ["React", "Tailwind CSS", "HTML", "CSS"],
-  backend: ["Node.js", "Express.js"],
-  database: ["MongoDB"],
-  currentlyLearning: ["GenAI", "RAG", "AI Agents"],
-  hobbies: ["Gym", "Anime", "Building Projects"],
-  goal: "Turn ideas into products",
+  languages: ["JavaScript", "Python"],
+
+  frontend: [
+    "React.js",
+    "Tailwind CSS",
+    "HTML5",
+    "CSS3"
+  ],
+
+  backend: [
+    "Node.js",
+    "Express.js",
+    "FastAPI"
+  ],
+
+  databases: ["MongoDB"],
+
+  genAI: [
+    "LangChain",
+    "LLM Integration",
+    "Prompt Engineering",
+    "AI Agents",
+    "Tool Calling",
+    "Short-Term Memory",
+    "RAG"
+  ],
+
+  tools: [
+    "Git",
+    "GitHub",
+    "Postman",
+    "Docker",
+    "VS Code"
+  ],
+
+  interests: [
+    "Agentic AI",
+    "AI-Powered Applications",
+    "Software Engineering"
+  ]
 };
 ```
 
 ---
 
-### ⚔️ Tech Arsenal
+### Tech Stack & Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,react,nodejs,express,mongodb,docker,postman,tailwind,vscode,git,github" />
+**Languages & Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python,react,html,css,tailwind" />
+</p>
+
+**Backend & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb" />
+</p>
+
+**AI & GenAI**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+`LangChain` · `Groq` · `LLMs` · `AI Agents` · `Prompt Engineering` · `Tool Calling` · `RAG`
+
+**Developer Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
 </p>
 
 ---
 
-### 🚀 Current Focus
+### What I'm Working On
 
-- 🤖 Building AI-powered applications
-- 📚 Mastering the MERN stack
-- 🧠 Exploring RAG & AI Agents
-- 🐍 Sharpening Python fundamentals
-- 💪 Staying consistent — code and gym both
+- Building AI-powered applications using LangChain and LLMs.
+- Developing intelligent AI Agents with custom tools and APIs.
+- Building Full Stack applications using the MERN stack.
+- Integrating Generative AI into real-world software.
+- Exploring RAG and advanced Agentic AI architectures.
+- Improving backend architecture and API development.
 
 ---
 
-### 🔥 GitHub Stats
+### Featured Areas
 
+| Domain | Technologies |
+|---|---|
+| Full Stack Development | MERN Stack |
+| Backend Engineering | Node.js, Express, FastAPI |
+| Generative AI | LangChain, LLMs, Groq |
+| Agentic AI | AI Agents, Tool Calling, Memory |
+| Database | MongoDB |
+| API Development | REST APIs, API Integration |
 
+---
+
+### GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ayushsoni30&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushsoni30&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushsoni30&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushsoni30&theme=tokyo-night&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=ayushsoni30&theme=github-dark-blue&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushsoni30&theme=github-dark&hide_border=true" />
 </p>
 
 ---
 
-### 🎯 2026 Roadmap
+### 2027 Goals
 
-- [x] Build production-grade AI projects
-- [x] Master system design fundamentals
-- [ ] Contribute to open source
-- [ ] Learn advanced backend architecture
-- [ ] Ship a SaaS product
-
----
-
-### 💭 Developer Philosophy
-
-> Build. Break. Learn. Repeat.
+- [x] Build Full Stack applications.
+- [x] Integrate LLMs using LangChain.
+- [x] Build AI Agents with custom tools.
+- [ ] Explore advanced Agentic AI architectures.
+- [ ] Deepen knowledge of RAG systems.
+- [ ] Contribute to open-source projects.
+- [ ] Build and launch an AI-powered SaaS product.
 
 ---
 
-### 🌐 Connect With Me
+### Developer Philosophy
+
+> "Build things that solve problems. Keep learning. Keep shipping."
+
+---
+
+### Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayushsoni3030/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/ayushsoni3030/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ayushsoni55aa@gmail.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
+  &nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ayushsoni55aa@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
-  <a href="https://www.instagram.com/yesiamyashh/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
+  &nbsp;
+  <a href="https://www.instagram.com/yesiamyashh/">
+    <img src="https://skillicons.dev/icons?i=instagram" />
   </a>
 </p>
 
----
-
 <p align="center">
-  ⚡ Building today for a better tomorrow ⚡
+  <img src="https://komarev.com/ghpvc/?username=ayushsoni30&color=58A6FF&style=flat-square&label=PROFILE+VIEWS" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ayushsoni30&color=blueviolet&style=for-the-badge" />
+  <b>Building the future, one application at a time.</b>
 </p>
