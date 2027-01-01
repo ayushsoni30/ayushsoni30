@@ -12,7 +12,20 @@
 
 ### About Me
 
-AI Software Engineer passionate about building intelligent applications by combining Full Stack Development with Generative AI.
+# Ayush Soni
+### AI Software Engineer | Full Stack Developer | GenAI Developer
+
+I'm a Software Developer passionate about building scalable web applications and intelligent software solutions. My work combines Full Stack Development with Generative AI, focusing on creating practical applications that solve real-world problems.
+
+I work with the MERN stack and Python-based backend technologies, building responsive frontend experiences, robust APIs, and database-driven applications. On the AI side, I'm exploring Generative AI and Agentic AI, working with LLMs, LangChain, Groq, AI agents, tool calling, and API integrations to develop AI-powered applications.
+
+I enjoy exploring new technologies, understanding systems beyond the surface, and transforming ideas into functional products. My goal is to bridge the gap between traditional software engineering and artificial intelligence by building scalable, reliable, and intelligent applications.
+
+- Building full-stack applications using MERN and FastAPI.
+- Developing AI agents using LangChain and Groq.
+- Working with LLM integration, custom tools, and short-term memory.
+- Exploring RAG and advanced Agentic AI architectures.
+- Interested in backend engineering, system architecture, and AI-powered products.
 
 ```yaml
 Name       : Ayush Soni
